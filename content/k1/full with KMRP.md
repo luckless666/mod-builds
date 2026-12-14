@@ -3218,25 +3218,6 @@ Installation Instructions
     If you cannot run .bat files or feel uncomfortable running this file, you will need to manually delete the files yourself, following the instructions [here](https://github.com/KOTOR-Community-Portal/mod-builds/blob/main/content/k1/redrob_deletions.md).
 :::
 
-### 4GB Patcher
-
-**Name:** [4GB Patcher](https://ntcore.com/?page_id=371)
-
-**Author:** Daniel Pistelli
-
-**Description:** This is a program which modifies your game's executable file to be able to utilize up to 4 gigabytes of RAM, since KOTOR is a 32-bit application and by default can only utilize 2 gigabytes. This will help the game run smoothly even with the larger texture throughput this build creates, and also reduces issues caused by a memory leak which is native to the game, preventing crashes and savegame corruption.
-
-**Category & Tier:** Patch / 1 - Essential
-
-**Installation Method:** Executable
-
-:::note
-Installation Instructions
-:   If you intend to add widescreen support, *proceed to the below section and* **FULLY** *apply your chosen widescreen resolution* **AND** *all additional widescreen support mods you choose to use* **BEFORE** *completing this step*. Once you are done applying all your chosen widescreen content, you are then free to apply this patch.
-    
-    Additionally, **DO NOT** apply this step with the Steam version of the game, unless you have applied the below widescreen patch! Without the modified widescreen .exe, Steam's executable copy is encrypted in such a way that executing this patcher will break it and prevent the game from launching. Although it's unfortunate to not have access to the patch, it doesn't introduce any fatal errors or shortcomings if you are on Steam and choose not to apply widescreen so it can be used; I recommend just being sure to exit your game and restart the application from the top once every four hours or so!
-:::
-
 ## Optional Widescreen & Extended Widescreen Support Mods
 
 If you want support for widescreen resolutions above 1280x1024, it's highly recommended that you follow the instructions presented in the following video. By using UniWS, you also avoid many of the issues caused by FlawlessWidescreen, including savegame corruption:
@@ -3258,53 +3239,6 @@ After you've applied UniWS, you can also install the mods below, which further e
 **Description:** Fixes visual issues in the turret cockpit caused by widescreen showing angles which were never supposed to be visible.
 
 **Category & Tier:** Bugfix / 3 - Suggested
-
-**Non-English Functionality:** YES
-
-**Installation Method:** Loose-File Mod
-
-### HR Menus
-
-**Name:** [KOTOR High Resolution Menus](https://deadlystream.com/files/file/1159-kotor-high-resolution-menus/?tab=comments)
-
-**Author:** ndix UR
-
-**Description:** Edits your game's .exe file to allow the in-game menus to be represented at your game's edited resolution rather than the permanent 800x600 of the default port. This will only work on the GoG, 4-disk, MacOS, and UniWS-patched Steam versions of the game; for it to be effective, the game must *already be patched* to your widescreen resolution of choice (IE, make sure you've applied UniWS first)!
-
-**Category & Tier:** Graphics Improvement / 1 - Essential
-
-**Non-English Functionality:** YES
-
-**Installation Method:** .bat Patcher with Loose-File Components
-
-:::note
-Installation Instructions
-:   Make a copy of your swkotor.exe (only AFTER having applied the UniWS widescreen patch) and paste it into the extracted mod folder with the .bat file within. Run the .bat file (NOT the .exe!) and input the necessary data. The .bat will generate a new file called swkotor.exe, as well as swkotor.exe.bak—*swkotor.exe is the correct file*, and the file with .bak appended at the end is a backup which you can safely delete. Take the new swkotor.exe file and replace the one in your main game directory with it, then move the HR Menus files for your selected resolution into your override folder.
-:::
-
-### HD UI Menu Pack
-
-**Name:** [HD UI Menu Pack](https://deadlystream.com/files/file/1226-hd-ui-menu-pack/)
-
-**Author:** ndix UR
-
-**Description:** While the previous mod allows the in-game menus to display at higher resolutions, it doesn't include the rebuilt icons and UI elements that would make those menus appear functional and sharp at higher resolution. This mod is designed to visually improve all the various menu UI elements so they're clear at the higher resolutions. For all intents, it's a mandatory patch of the above mod.
-
-**Category & Tier:** Patch / 1 - Essential
-
-**Non-English Functionality:** YES
-
-**Installation Method:** Loose-File Mod
-
-### Workbench Camera Tweak
-
-**Name:** [Workbench Upgrade Screen Camera Tweak](https://deadlystream.com/files/file/1742-workbench-upgrade-screen-camera-tweak-for-k1/)
-
-**Author:** Darth Parametric
-
-**Description:** A camera tweak for running the game at higher resolutions intended to allow you to examine weapon models with a little bit more detail in the Workbench upgrade screen.
-
-**Category & Tier:** Graphics Improvement / 4 - Optional
 
 **Non-English Functionality:** YES
 
@@ -3364,57 +3298,6 @@ Installation Instructions
 
 **Installation Method:** Loose-File Mod
 
-### Widescreen Fade Fix
-
-**Name:** [Widescreen Fade Fix](https://deadlystream.com/files/file/1792-kotor-widescreen-fade-fix/)
-
-**Author:** Doiinko
-
-**Description:** At modded resolutions, part of the screen fades in at a different speed than the rest of the screen. This simple mod fixes the fade so it's uniform.
-
-**Category & Tier:** Bugfix / 3 - Suggested
-
-**Non-English Functionality:** YES
-
-**Installation Method:** Loose-File Mod
-
-### Main Menu Widescreen Fix
-
-**Name:** [Main Menu Widescreen Fix](https://deadlystream.com/files/file/1173-k1-main-menu-widescreen-fix/)
-
-**Author:** DarthParametric
-
-**Description:** Like the turret cockpit, by default the game's main menu isn't intended to be viewed in widescreen. This fix widens the viewing angle of the main menu and moves the smoke effects to the edge of the screen, so the menu appears as it should even in higher resolutions.
-
-**Category & Tier:** Bugfix / 2 - Recommended
-
-**Non-English Functionality:** YES
-
-**Installation Method:** Loose-File Mod
-
-### Cutscenes Rescaled
-
-**Name:** [K1 Cutscenes Rescaled](https://deadlystream.com/files/file/2380-k1-cutscenes-rescaled/)
-
-**Author:** Pops Maellard
-
-**Description:** This mod is a *killer* cutscene improvement mod, using a very clean, very sharp AI pass to upscale and clarify the cutscenes. A movie replacer like this is necessary to fix the fullscreen bug which causes forced game minimization when cutscenes play (plus they're just *really* good), so it's hugely recommended to use it whether you experience issues with fullscreen play or not.
-
-Unfortunately, there's a price for the quality of Pops's work: the files are extremely hefty, coming in at a whopping 15 gigs. This mod is by far the better of the two cutscene mods available, but if you're on limited data, a poor connection or have limited drive space, it's a much better idea to use naelavok's remastered cutscenes below rather than Pops's version here. If you've got the space and the speed, though, this is where it's at.
-
-**Category & Tier:** Graphics Improvement / 1 - Essential
-
-**Non-English Functionality:** YES
-
-**Installation Method:** Loose-File Mod
-
-:::note
-Installation Instructions
-:   Choose the resolution option which most closely fits your monitor's screen size during the download process. I *STRONGLY* recommend choosing the 30fps option for that resolution—there have been crashes directly linked to the 60fps versions. When installing, there will be several optional files based on how dialogue in cutscenes are displayed (floating text or not, etc). Which of these you choose is your preference; use the mod screenshots to determine. Bear in mind that the files from this mod go in your *movies* folder, not override.
-    
-    If you experience issues with the game minimizing during cutscenes, it might be necessary to go to [this video](https://www.youtube.com/watch?v=bA5l6HVs4Y4) and following the instructions to use RAD tools to "upscale" the cutscenes to match your exact resolution, though I have not personally attempted this so I don't know how much time it would take to complete. I would estimate around 8 hours, which is the typical time it takes for the native movies to be scaled to 1920x1080 using the same system, but remember that this would be a fully-automated process.
-:::
-
 ### Remastered Cutscenes
 
 **Name:** [KOTOR Remastered Cutscenes](https://www.nexusmods.com/kotor/mods/1306)
@@ -3440,6 +3323,20 @@ Installation Instructions
     
     If you experience issues with the game minimizing during cutscenes, it might be necessary to go to [this video](https://www.youtube.com/watch?v=bA5l6HVs4Y4) and following the instructions to use RAD tools to "upscale" the cutscenes to match your exact resolution, though I have not personally attempted this so I don't know how much time it would take to complete. I would estimate around 8 hours, which is the typical time it takes for the native movies to be scaled to 1920x1080 using the same system, but remember that this would be a fully-automated process.
 :::
+
+### KOTOR Modern Restoration Patch
+
+**Name:** [KOTOR Modern Restoration Patch](https://www.nexusmods.com/kotor/mods/1879))
+
+**Author:** RaymanGT 
+
+**Description:** Modern Restoration Patch
+
+**Category & Tier:** Overall Improvement / 1 - Essential
+
+**Non-English Functionality:** YES
+
+**Installation Method:** Installer Mod
 
 ## Misc. Basegame Issues & Fixes
 
