@@ -41,10 +41,6 @@ Not long ago many AMD cards experienced extreme and frequent crashing when playi
 
 Please see [this link](/modding/mod_builds/macos) for installation assistance for the game and these mods.
 
-### Amazon Games Players
-
-For unknown reasons, the Amazon Games version of KOTOR has a modified executable and initiation file which breaks the Miles sound system, and automatically disables both movies and sound. Follow the steps [here](https://deadlystream.com/files/file/2377-amazon-gamess-k1-release-soundsmovies-fix/) to restore these features. It's okay to do this now even if you intend to patch widescreen in later, just bear in mind when you do move to patch in widescreen that you already have the editable executable downloaded.
-
 ### Linux Players
 
 Please note, case-sensitivity is an issue with many Linux systems (as you may expect). For those not running a case-insensitive distro, you will need to batch-lowercase any mod files--*any* mod files, not just the files that end up in your override directory. It's likely you will need to both lowercase the files before installing any installer-based mod and then again at the end of the process as a batch action in your game directory and all subfolders, as the TSLPatcher/HoloPatcher will generate several files as part of their install processes which will have capitals that are misread.
