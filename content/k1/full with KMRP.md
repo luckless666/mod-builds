@@ -448,20 +448,6 @@ Installation Instructions
 :   Move all the loose files to the Override. If you'd like KOTOR 2-style specialty cards (green-colored), move the files from the "green" folder to the override folder as well.
 :::
 
-### HD PC Portraits
-
-**Name:** [HD PC Portraits](https://deadlystream.com/files/file/1547-hd-pc-portraits/)
-
-**Author:** ndix UR
-
-**Description:** ndix strikes again with a wonderful upscale that takes all the default player character portraits and sharpens them without altering their appearance. This mod is great for keeping a unified sense of high graphical fidelity, especially when playing in widescreen.
-
-**Category & Tier:** Graphics Improvement / 3 - Suggested
-
-**Non-English Functionality:** YES
-
-**Installation Method:** Loose-File Mod
-
 ### PMHA05 HD
 
 **Name:** [PMHA05 HD](https://deadlystream.com/files/file/1857-pmha05-hd/)
@@ -841,30 +827,6 @@ Installation Instructions
 :::note
 Download Instructions
 :   Download just the random UI elements download, not the optional T3-M4 request.
-:::
-
-### HD NPC Portraits
-
-**Name:** [HD NPC Portraits](https://deadlystream.com/files/file/1213-hd-npc-portraits/)
-
-**Author:** ndix UR
-
-**Description:** A companion to his PC portrait rework, HD NPC Portraits takes all the companion portraits and drastically improves their quality without modifying the underlying aesthetic.
-
-**Category & Tier:** Graphics Improvement / 3 - Suggested
-
-**Non-English Functionality:** YES
-
-**Installation Method:** Loose-File Mod
-
-:::note
-Download Instructions
-:   Download the V2 option.
-:::
-
-:::note
-Installation Instructions
-:   Ignore the 'V1 Looks' option.
 :::
 
 ### Male NPC Clothing
